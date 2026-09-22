@@ -1,93 +1,168 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/Y4ak9Ki2GZCbJxAnJD/giphy.gif" width="200"/>
-  
-  <div id="badges">
-  <a href="https://www.linkedin.com/in/ihorcherniavskyi">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://www.instagram.com/f3anofficial">
-    <img src="https://img.shields.io/badge/Instagram-white?style=for-the-badge&logo=instagram" alt="Instagram Badge"/>
-  </a>
-  <a href="https://t.me/f3anofficial">
-    <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Badge"/>
-  </a>
-  <a href="mailto:cherniavskyiihor@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
-  <img src="https://komarev.com/ghpvc/?username=f3an&style=flat-square&color=blue" alt="Views Badge"/>
-   <a href="https://www.codewars.com/users/f3an">
-        <img src="https://www.codewars.com/users/f3an/badges/micro"
-             title="CodeWars" alt="CodeWars"/>
-   </a>
-  <h1>
-    Hey there
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-  </h1>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AndreySamokish/AndreySamokish/main/header.gif" width="100%" alt="Header"/>
 
-</div>
+  <h1>Ihor Cherniavskyi</h1>
+  <p><b>Senior Software Engineer · Node.js / TypeScript · Fintech, Payments & Applied AI 🇺🇦</b></p>
 
+  <p>
+    <a href="https://www.linkedin.com/in/ihorcherniavskyi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="https://t.me/f3anDev"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+    <a href="mailto:cherniavskyiihor@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  </p>
 
-<div align="center" id="banner">
-  <img src="https://media.giphy.com/media/eSwGh3YK54JKU/giphy.gif" width="400" height="150"/>
-</div>
-
-
----
-### 👨‍💻 About Me :
- I am Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Ukraine🇺🇦.
-  - 🔭 Working on myself
-  - 🌱 Learning modern front end technologies
-  - 🗿 In my free time, I like to read fiction such as The Witcher <img src="https://i.pinimg.com/originals/3f/78/08/3f7808a419c74cd1eec609ce71b9fced.jpg" width="40"> or Harry Potter ⚡️.
-  - A special place in my ❤️ is occupied by board games 🎲
-  - :mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/ihorcherniavskyi)
-
----
-
-### :hammer_and_wrench: Languages and Tools :
-<div id="technologies">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40"    height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" **alt="TypeScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-original.svg" title="TailWindcss" **alt="TailWindcss" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" title="Firebase" alt="Firebase" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" title="PostgreSQL" **alt="PostgreSQL" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg" title="MongoDB" **alt="MongoDB" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="VScode" **alt="VSCode" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/yarn/yarn-original.svg" title="Yarn" **alt="Yarn" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="Git" **alt="Git" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/eslint/eslint-original.svg" title="Eslint" **alt="Eslint" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/rabbitmq/rabbitmq-original.svg" title="rabbitmq" **alt="rabbitmq" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redis/redis-plain.svg" title="redis" **alt="redis" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-plain.svg" title="docker" **alt="docker" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/bun/bun-original.svg" title="bun" **alt="bun" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/githubactions/githubactions-original.svg" title="githubactions" **alt="githubactions" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/trello/trello-original.svg" title="trello" **alt="trello" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/fastify/fastify-original.svg" title="fastify" **alt="fastify" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/express/express-original.svg" title="express" **alt="express" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/figma/figma-original.svg" title="figma" **alt="figma" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/homebrew/homebrew-original.svg" title="homebrew" **alt="homebrew" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/jest/jest-plain.svg" title="jest" **alt="jest" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" title="linux" **alt="linux" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/npm/npm-original-wordmark.svg" title="npm" **alt="npm" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original.svg" title="postman" **alt="postman" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/swagger/swagger-original.svg" title="swagger" **alt="swagger" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/ubuntu/ubuntu-original.svg" title="ubuntu" **alt="ubuntu" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vitejs/vitejs-original.svg" title="vitejs" **alt="vitejs" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/knexjs/knexjs-original.svg" title="knexjs" **alt="knexjs" width="40" height="40"/>&nbsp;  
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mongoose/mongoose-original.svg" title="mongoose" **alt="mongoose" width="40" height="40"/>&nbsp;  
+  <p>
+    <a href="https://www.codewars.com/users/f3an"><img src="https://www.codewars.com/users/f3an/badges/large" alt="Codewars profile"/></a>
+  </p>
 </div>
 
 ---
 
-### :fire: My Stats :
-<div id="git-stats" align="center">
-  <img src="http://github-readme-streak-stats.herokuapp.com?user=f3an&theme=dark&background=000000">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=f3an&show_icons=true&theme=vision-friendly-dark">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=f3an&layout=compact&theme=vision-friendly-dark">
+## 👨‍💻 About me
+
+Backend-focused Software Engineer with 6+ years of commercial experience building and operating fintech platforms — B2B financial systems and crypto payment infrastructure. Comfortable owning the platform side too: CI/CD, Docker-based environments, message-queue microservices, and internal tooling. Recently focused on applied AI — LLM agents, RAG, and on-device model deployment.
+
+- 🏦 Payment gateway integrations, monolith → microservices migrations, internal platform tooling
+- 🤖 RAG agents, MCP tool-calling, and on-device Whisper deployment
+- 👥 Led a team of six, regularly stood in for the team lead — hiring, mentoring, architecture calls
+- ♟️ Off the clock: board games and a well-worn copy of *The Witcher*
+- 📫 Best way to reach me: [LinkedIn](https://www.linkedin.com/in/ihorcherniavskyi) or [Telegram](https://t.me/f3anDev)
+
+## 🛠️ Tech stack
+
+**Backend & data**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" title="NestJS" alt="NestJS" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" title="Express" alt="Express" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="MongoDB" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" title="Redis" alt="Redis" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg" title="RabbitMQ" alt="RabbitMQ" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elasticsearch/elasticsearch-original.svg" title="Elasticsearch" alt="Elasticsearch" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" title="Firebase" alt="Firebase" width="40" height="40"/>
+</p>
+
+**AI / LLM**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/openai/openai-original.svg" title="OpenAI API" alt="OpenAI" width="40" height="40"/>&nbsp;
+  <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" title="Anthropic SDK" alt="Anthropic" height="40"/>&nbsp;
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" title="Model Context Protocol" alt="MCP" height="40"/>&nbsp;
+  <img src="https://img.shields.io/badge/RAG-4B8BBE?style=for-the-badge" title="RAG / Vector Search" alt="RAG" height="40"/>&nbsp;
+  <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge" title="whisper.cpp" alt="Whisper" height="40"/>
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" title="Next.js" alt="Next.js" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" title="Redux Toolkit" alt="Redux" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt="Tailwind CSS" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg" title="Electron" alt="Electron" width="40" height="40"/>
+</p>
+
+**DevOps & Observability**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" title="Nginx" alt="Nginx" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" title="GitHub Actions" alt="GitHub Actions" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" title="Grafana" alt="Grafana" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg" title="Prometheus" alt="Prometheus" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"/>
+</p>
+
+## 💼 Experience highlights
+
+**Backend / Platform Engineer @ SkyDev** · 2022 — present
+B2B fintech platform — payments, admin panel, internal platform tooling.
+
+- 🏗️ Migrated a monolithic payment platform into **five microservices** over RabbitMQ (auth/RBAC, wallet, network, transaction, webhook)
+- 🛠️ Designed and built an internal ops tool solo — stateless microservices behind a gateway, RBAC with audit logging, browser-based SSH terminal
+- 💳 Delivered a third-party payment gateway integration end to end — webhooks, signature validation, provider migrations
+- 🤖 Built an internal RAG agent (OpenAI API) for customer support — Confluence docs synced into a vector DB, semantic search grounding responses
+- ⚙️ Owned CI/CD from the ground up — reusable workflows and composite actions shared across 6-8 repositories
+- 📊 Profiled and optimised a system sustaining ~1,000 RPS, ran live migrations on tables of 1-3 million records
+- 👥 Led a team of six for 8 months, regularly covered the team lead otherwise — onboarding, 20+ technical interviews, mentoring
+- 📈 450+ tickets delivered over four years, 2,000+ contributions org-wide
+
+**Backend Engineer (part-time) @ Maxylogic** · 2025 — present
+NestJS + Prisma API built from scratch for a mobile app, plus invite-token flows on Firebase Cloud Functions.
+
+## 🚀 Selected projects
+
+<table>
+<tr>
+<td width="50%">
+
+**[Mova-Flow](https://github.com/f3an/Mova-Flow)**
+`Electron` `TypeScript` `whisper.cpp`
+
+Offline speech-to-text desktop app. One GPU host serves multiple thin clients over the local network — automatic hardware detection, CUDA/CPU build selection, HS256 token auth with timing-safe comparison.
+
+</td>
+<td width="50%">
+
+**AI grocery-planning agent**
+`NestJS` `Anthropic SDK` `MCP` `React`
+
+Built at a national retailer's AI hackathon. Turns "plan meals for the weekend" into a real cart through the retailer's official MCP server — per-user OAuth, tool-calling for ingredient selection.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**B2B crypto payment platform**
+`NestJS` `RabbitMQ` `PostgreSQL` `TronWeb`
+
+TRON/USDT platform for business wallets — wallet monitoring, automatic sweeping, non-custodial signing. Started as a monolith, decomposed into five microservices.
+
+</td>
+<td width="50%">
+
+**Internal RAG support agent**
+`OpenAI API` `Vector DB` `Confluence`
+
+Syncs project docs from Confluence into a vector database on a schedule, retrieves context via semantic search to ground customer-support responses in current documentation.
+
+</td>
+</tr>
+</table>
+
+## 🌱 Currently exploring
+
+Agentic engineering, MCP-based tool-calling systems, and on-device LLM/ASR deployment (Ollama, vLLM, whisper.cpp).
+
+## 🔥 GitHub stats
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=f3an&theme=github-dark-blue&hide_border=true"/>
+    <img src="https://streak-stats.demolab.com?user=f3an&theme=default&hide_border=true" alt="GitHub contribution streak"/>
+  </picture>
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=f3an&show_icons=true&theme=github_dark_dimmed&hide_border=true&count_private=true"/>
+    <img src="https://github-readme-stats.vercel.app/api?username=f3an&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats" height="165"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=f3an&layout=compact&theme=github_dark_dimmed&hide_border=true"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=f3an&layout=compact&theme=default&hide_border=true" alt="Top languages" height="165"/>
+  </picture>
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Let's talk
+
+Open to Senior Software Engineer roles — backend, platform, and applied AI.
+Reach out on [LinkedIn](https://www.linkedin.com/in/ihorcherniavskyi) or [Telegram](https://t.me/f3anDev).
+
 </div>
