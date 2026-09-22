@@ -47,7 +47,7 @@ Backend-focused Software Engineer with 6+ years of commercial experience buildin
 **AI / LLM**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/openai/openai-original.svg" title="OpenAI API" alt="OpenAI" width="40" height="40"/>&nbsp;
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" title="OpenAI API" alt="OpenAI" height="40"/>&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" title="Anthropic SDK" alt="Anthropic" height="40"/>&nbsp;
   <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" title="Model Context Protocol" alt="MCP" height="40"/>&nbsp;
   <img src="https://img.shields.io/badge/RAG-4B8BBE?style=for-the-badge" title="RAG / Vector Search" alt="RAG" height="40"/>&nbsp;
