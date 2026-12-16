@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About me
 
-Backend-focused Software Engineer with 6 years of commercial experience building and running fintech platforms — a multi-tenant B2B ERP and crypto payment infrastructure. I also own the platform side: CI/CD, Docker environments, message-queue microservices and internal tooling. In my own time I build local-first desktop apps — AI tools and a coding game — and ship them for real: installers, auto-updates and CI releases.
+Backend-focused Software Engineer with 6 years of commercial experience building and running fintech platforms — a multi-tenant B2B ERP and crypto payment infrastructure. I also own the platform side: CI/CD, Docker environments, message-queue microservices and internal tooling. In my own time I build local-first desktop apps — AI tools, a coding game and a Mac App Store app — and ship them for real: installers, auto-updates and CI releases.
 
 - 🏦 Payment gateway integrations, monolith → microservices migrations, internal platform tooling
 - 🤖 RAG agents, MCP tool-calling, AI code-review agents in CI, local speech-to-text with whisper.cpp
@@ -64,6 +64,7 @@ Backend-focused Software Engineer with 6 years of commercial experience building
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" title="Vite" alt="Vite" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt="Tailwind CSS" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg" title="Electron" alt="Electron" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" title="Swift" alt="Swift" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chrome/chrome-original.svg" title="Chrome extensions (MV3)" alt="Chrome" width="40" height="40"/>
 </p>
 
@@ -79,6 +80,15 @@ Backend-focused Software Engineer with 6 years of commercial experience building
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"/>
 </p>
+
+## ❄️ On the Mac App Store
+
+<a href="https://flakesapp.com"><img src="https://flakesapp.com/media/og-en-v3.png" alt="Flakes: weather for your Mac. Snow piling up on the windows of a Mac desktop, with a snowman" width="100%"/></a>
+
+**[Flakes](https://flakesapp.com)** · [Lite, free](https://apps.apple.com/app/id6833933081) · [Pro](https://apps.apple.com/app/id6833933155)
+`Swift` `AppKit` `SpriteKit` `Cloudflare Workers`
+
+Weather for your Mac: snow, sakura, rain and falling leaves drift over your apps and pile up on your windows. Native, no permissions, no network requests. Designed, built and marketed solo, down to the site, the video ads and the analytics dashboard. Reached **#1 in paid Entertainment apps** on the Mac App Store in Ukraine (December 2026). Closed source.
 
 ## 🚀 Open-source projects
 
