@@ -133,6 +133,8 @@ Built at Silpo's AI Factory hackathon. Plans a family's meals under budget and a
 
 ## 💼 Experience highlights
 
+**Software Engineer @ Ezra** · Nov 2026 — Present
+
 **Backend / Platform Engineer → Team Lead → Senior Engineer @ SkyDev** · 2022 — 2026
 Product company — multi-tenant ERP for 40+ B2B fintech clients, crypto payment platform, internal tooling.
 
@@ -178,7 +180,7 @@ Agent harnesses and evals, MCP-based tool-calling systems, and local LLM / speec
 
 ### 💬 Let's talk
 
-Open to Senior Software Engineer roles — backend, platform and applied AI.
+Software Engineer at Ezra. Happy to talk backend, platform, applied AI and Mac apps.
 Reach out on [LinkedIn](https://www.linkedin.com/in/ihorcherniavskyi) or [Telegram](https://t.me/f3anDev).
 
 </div>
